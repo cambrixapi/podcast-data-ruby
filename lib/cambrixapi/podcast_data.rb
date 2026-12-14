@@ -1,0 +1,6 @@
+require_relative "podcast_data/version"
+require_relative "podcast_data/constants"
+require_relative "podcast_data/errors"
+require_relative "podcast_data/page"
+require_relative "podcast_data/core"
+require_relative "podcast_data/client"
